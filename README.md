@@ -1,4 +1,4 @@
-# ICM coastal marsh model
+# ICM coastal marsh model: water level and salinity in small coastal marshes
 
 A modified ICM-Hydro for small coastal marshes. ICM-Hydro is the hydrology part of the Integrated Compartment Model of the Louisiana Coastal Master Plan (Meselhe et al. 2013). The marsh is split into cells. Links join neighbouring cells, either as channels or as flow over the marsh surface. For every cell the model gives daily water level, salinity and temperature. It also gives the daily flow through every link.
 
@@ -95,3 +95,5 @@ The main model settings can be changed through environment variables of `make_in
 The ICM-Hydro source is under GPL-3 (`model/src/LICENSE`). The original description is in `model/src/README.md`.
 
 Meselhe, E., McCorquodale, J.A., Shelden, J., Dortch, M., Brown, T.S., Elkan, P., Rodrigue, M.D., Schindler, J.K., and Wang, Z. 2013. Ecohydrology component of Louisiana's 2012 Coastal Master Plan: mass-balance compartment model. Journal of Coastal Research, Special Issue 67, 16–28.
+
+The Hynes Bay example is described at [nailbeisekenov.com](https://nailbeisekenov.com/research/hynes-bay/).
